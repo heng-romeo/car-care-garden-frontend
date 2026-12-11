@@ -1,0 +1,58 @@
+/* =====================================
+   ADMIN LAYOUT
+===================================== */
+
+.admin-layout {
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+
+  background: #030b12;
+  color: #f8fafc;
+
+  font-family: "Outfit", sans-serif;
+}
+
+/* Main Area */
+
+.admin-main {
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin-left: 265px;
+
+  display: flex;
+  flex-direction: column;
+
+  transition: margin-left 0.3s ease;
+}
+
+/* Content Area */
+
+.admin-content {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+
+  padding: 30px;
+  background: #030b12;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 900px) {
+  .admin-main {
+    margin-left: 0;
+  }
+
+  .admin-content {
+    padding: 25px 20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .admin-content {
+    padding: 20px 15px;
+  }
+}
